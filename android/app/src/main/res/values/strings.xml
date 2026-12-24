@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">WaqtWatch clock</string>
+    <string name="widget_about">Time, date and days left to your next event</string>
+</resources>
