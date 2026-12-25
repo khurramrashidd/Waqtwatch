@@ -39,3 +39,8 @@ flutter run --dart-define=UPDATE_DEMO=lock
 Weather: MET Norway, CC BY 4.0. Place name: BigDataCloud. Font: Figtree, SIL Open Font License 1.1.
 
 `store/icon-512.png` is the Play Store icon.
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
